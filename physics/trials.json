@@ -1,0 +1,68 @@
+[
+  {
+    "id": "B1",
+    "title": "Let the support move",
+    "setup": "On variant B, a 1.10 mm jaw and the fixed part share 0.057312 mm of height. Free the top of the part. Keep the same imposed squeeze and 0.36 mm mesh.",
+    "claim": "Both flat faces still overlap the jaw in height.",
+    "checks": {
+      "width": "Measure the unloaded width",
+      "span": "Compare both loaded face heights with the jaw",
+      "force": "Read the total squeezing force"
+    }
+  },
+  {
+    "id": "M1",
+    "title": "Refine the mesh",
+    "setup": "On variant A with the top fixed, the force per tooth is 1.396082 N at a 0.44 mm mesh. Refine the mesh to 0.36 mm without changing the imposed squeeze.",
+    "claim": "The force per tooth stays within 1% of the previous value.",
+    "checks": {
+      "force": "Recompute the force per tooth",
+      "strain": "Inspect the largest local strain",
+      "span": "Measure the gap at the jaw"
+    }
+  },
+  {
+    "id": "P1",
+    "title": "Follow the part after release",
+    "setup": "A rigid model of variant A cleared all 104 guide positions. Add the scaled displacement field with the top free. The jaw has already let go.",
+    "claim": "Every guide position still has an intersection volume at or below 0.00001 mm³.",
+    "checks": {
+      "force": "Read the force just before release",
+      "last": "Inspect only the final position",
+      "path": "Check intersection volume at each guide position"
+    }
+  },
+  {
+    "id": "B2",
+    "title": "Try a taller jaw",
+    "setup": "On variant B, the 1.70 mm jaw shares 0.657312 mm of height with the fixed part. Free the top again. Keep the 0.36 mm mesh and the prescribed squeeze.",
+    "claim": "Both flat faces still overlap the jaw in height.",
+    "checks": {
+      "path": "Inspect the path after the jaw leaves",
+      "span": "Compare both loaded face heights with the taller jaw",
+      "width": "Measure the unloaded jaw width"
+    }
+  },
+  {
+    "id": "P2",
+    "title": "Stop at handoff",
+    "setup": "The rigid model cleared the first 29 positions of variant A. Add the same scaled displacement field with the top free. This time, stop at handoff, before the guide phase.",
+    "claim": "Each of these 29 positions stays at or below 0.00001 mm³ of intersection.",
+    "checks": {
+      "path": "Compare intersection volumes through handoff",
+      "last": "Inspect just the last guide position",
+      "strain": "Read the highest local strain"
+    }
+  },
+  {
+    "id": "M2",
+    "title": "Check the most stretched point",
+    "setup": "On variant A with the top fixed, peak tensile strain at the top is 0.616997% at a 0.44 mm mesh. Refine to 0.36 mm. Use the relative change in strain.",
+    "claim": "Peak strain stays within 1% of its previous value.",
+    "checks": {
+      "force": "Compare the two forces per tooth",
+      "mean": "Compare only the average strain",
+      "strain": "Compare peak local strain on both meshes"
+    }
+  }
+]

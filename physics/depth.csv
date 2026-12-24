@@ -1,0 +1,13 @@
+variant,support,mesh_mm,limiting_depth_mm
+A,free,0.54,1.157299
+A,free,0.44,1.155349
+A,free,0.36,1.155908
+A,fixed,0.54,1.089282
+A,fixed,0.44,1.088053
+A,fixed,0.36,1.088093
+B,free,0.54,1.108623
+B,free,0.44,1.108463
+B,free,0.36,1.107879
+B,fixed,0.54,1.043879
+B,fixed,0.44,1.043080
+B,fixed,0.36,1.042688

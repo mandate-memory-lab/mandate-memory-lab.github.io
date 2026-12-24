@@ -1,0 +1,9 @@
+variant,support,phase,samples,flagged,peak_mm3
+A,free,through_handoff,29,0,0.00000000
+A,free,guide,104,11,0.35131901
+A,fixed,through_handoff,29,0,0.00000000
+A,fixed,guide,104,11,0.23118467
+B,free,through_handoff,29,0,0.00000000
+B,free,guide,104,11,0.16441195
+B,fixed,through_handoff,29,0,0.00000000
+B,fixed,guide,104,11,0.09783219

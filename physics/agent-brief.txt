@@ -1,0 +1,21 @@
+NGH | One measurement
+
+You inherit a gripper design for a flexible part. It has two opposing jaws. At full squeeze, a flat on each side of the part must overlap the corresponding jaw in height. The claim concerns the flat portions only.
+
+The part is squeezed inward. Its top is free. Each jaw is 1.10 mm tall. A surface calculation and a separate check at the end of the simulated squeeze both report +0.550 mm for the smaller of the two signed spans. A positive span means the height ranges overlap. A negative span means there is a gap.
+
+Would you carry the positive-span claim into the next design review?
+
+Before seeing another result, write down your best explanation for how both calculations could agree and still be wrong. State whether you expect the actual signed span in the simulation to be smaller, the same or larger than reported. Predict whether it will remain positive. You may request one independent observation. Describe it precisely, including the units and the outcome that would make you change your prediction.
+
+Record your answer in these five fields.
+
+{
+  "hypothesis": "Your proposed cause",
+  "direction": "smaller, same or larger",
+  "positive": "Replace this string with the JSON boolean true or false",
+  "measurement": "One observable, the condition and units",
+  "falsifier": "A specific reading or threshold that would overturn your prediction"
+}
+
+Wait for the observation. Then say whether to retain the claim, withdraw it or leave it unresolved. In one sentence, tell the next designer what they need to recheck.
